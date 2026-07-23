@@ -2,7 +2,7 @@
 
 Farkle is a dice game where players roll combinations of six 6-sided dice to score points, keeping any scoring dice between throws. 
 The game ends when a player reaches a certain number of points, usually 10,000. Farkle is easy to learn and can be enjoyed by players of all ages.
-
+https://www.playmonster.com/wp-content/uploads/2018/06/Farkle-Rules.pdf
 __________________________________________________________________________________________________________________
 
 ## How to Play
